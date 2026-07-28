@@ -7,8 +7,8 @@ const MetricsBar = () => {
     {
       id: 1,
       icon: <GraduationCap size={32} />,
-      value: "9.8",
-      label: "CGPA (Academic Rank: 4th)"
+      value: "9.77",
+      label: "BTech Final Year | CGPA (Academic Rank: 4th)"
     },
     {
       id: 2,

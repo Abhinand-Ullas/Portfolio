@@ -6,9 +6,17 @@ import { FaGithub, FaLinkedin } from 'react-icons/fa';
 const ProjectRoadmap = () => {
   const projects = [
     {
+      id: "iist-intern",
+      title: "Intern at IIST, Thiruvananthapuram",
+      date: "May 2026 - July 2026",
+      description: "Summer Intern at Indian Institute of Space Science and Technology (IIST) under Professor Vinoth B R. Developed 'Compressible Flow ToolKit', a cross-platform educational application implementing 5+ compressible-flow analysis modules for aerospace education. Intended for deployment on the Google Play Store.",
+      github: null,
+      link: null
+    },
+    {
       id: "nutrilifeguard",
       title: "NutriLifeGuard - Research Collaboration",
-      date: "Jan 2026 - Ongoing",
+      date: "Jan 2026 - June 2026",
       description: "Collaborating with the Home Science Department of St. Teresa’s College, Ernakulam to develop NutriLifeguard, a Flutter-based mobile health application designed for research purposes in nutrition and lifestyle analysis. Implementing backend integration using Supabase and Firebase Authentication, with features including BMI calculation, calorie tracking, and a Kerala-specific food database for personalized dietary insights.",
       github: "https://github.com/Abhinand-Ullas/Health_App",
       link: null
@@ -16,10 +24,18 @@ const ProjectRoadmap = () => {
     {
       id: "mysupplyco",
       title: "MySupplyCo - Academic Mini Project",
-      date: "Jan 2026 - Ongoing",
+      date: "Jan 2026 - April 2026",
       description: "Developed a cross-platform mobile application providing real-time inventory visibility for Kerala SupplyCo outlets, enabling users to check product availability, receive restock notifications, and access multilingual, offline-supported services. Built using Flutter, Django, PostgreSQL, and Supabase with a scalable three-layer architecture. Currently a fully functional prototype, with efforts underway to obtain approval from KDISC for real-world implementation.",
       github: "https://github.com/Abhinand-Ullas/Supply_co_app",
       link: null
+    },
+    {
+      id: "blindfold",
+      title: "Blindfold - Cybersecurity Tool",
+      date: "February 2026",
+      description: "Secured Top 5 position in Innovate 2.0 Hackathon conducted by InApp. Developed a Python-based AI digital forensics solution for automated detection and secure handling of sensitive digital media. Integrated face recognition, NSFW, and deepfake detection models in a multi-stage pipeline, and implemented AES-RSA hybrid encryption for case-based secure access.",
+      github: null,
+      link: "https://www.youtube.com/watch?v=fHt5mt_ZKYw&feature=youtu.be"
     },
     {
       id: "flutterworkshop",

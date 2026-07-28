@@ -4,7 +4,7 @@ import { Code2, Layers, Wrench } from 'lucide-react';
 import { 
   SiPython, SiCplusplus, SiC, SiDart, 
   SiFlutter, SiDjango, SiFigma, SiHtml5, SiCss,
-  SiFirebase, SiPostgresql, SiSupabase, SiGit
+  SiFirebase, SiPostgresql, SiSupabase, SiGit, SiNotion
 } from 'react-icons/si';
 import { FaJava, FaDatabase } from 'react-icons/fa';
 
@@ -43,7 +43,8 @@ const SkillsGrid = () => {
         { name: "Firebase", icon: <SiFirebase />, color: "#FFCA28" },
         { name: "PostgreSQL", icon: <SiPostgresql />, color: "#4169E1" },
         { name: "Supabase", icon: <SiSupabase />, color: "#3ECF8E" },
-        { name: "Git", icon: <SiGit />, color: "#F05032" }
+        { name: "Git", icon: <SiGit />, color: "#F05032" },
+        { name: "Notion", icon: <SiNotion />, color: "#FFFFFF" }
       ]
     }
   ];
